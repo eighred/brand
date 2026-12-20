@@ -4,7 +4,7 @@
 
 ## Naming
 
-Use **Eighred Company** on first mention and **Eighred** thereafter. **The Project White Room** is a software initiative of Eighred Company. **White Room** is the short navigation label. Use **Roklio** for the chess product.
+Use **Eighred Company** on first mention and **Eighred** thereafter. **The Project White Room** is a software initiative of Eighred Company. **White Room** is the short navigation label. Use **Roklio** for the chess product and **Unicorn** for the video notebook. [White Room identity](https://github.com/theprojectwhiteroom/brand).
 
 ## Artwork
 

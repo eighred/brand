@@ -7,7 +7,7 @@ A visual reference for Eighred Company and The Project White Room. [Identity gui
 | Identity | Primary artwork | Profile image |
 |---|---|---|
 | Eighred Company | [Wordmark](assets/eighred/wordmark.svg) · [Symbol](assets/eighred/mark.svg) | [Company](assets/eighred/profile.png) |
-| The Project White Room | [Room](assets/white-room/room.svg) | [Project](assets/white-room/room.png) |
+| The Project White Room | [Room](assets/white-room/room.svg) | [Project](assets/white-room/room.png) · [Full identity](https://github.com/theprojectwhiteroom/brand) |
 
 ## Portraits
 

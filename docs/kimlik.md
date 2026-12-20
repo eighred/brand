@@ -2,7 +2,7 @@
 
 [Koleksiyon](../README.md) · [English](identity.md)
 
-İlk kullanımda **Eighred Company**, sonraki kullanımlarda **Eighred** yazılır. **The Project White Room** şirketin yazılım girişimidir. Kısa menü etiketi **White Room** olarak kullanılır. Satranç ürününün adı **Roklio** olarak korunur.
+İlk kullanımda **Eighred Company**, sonraki kullanımlarda **Eighred** yazılır. **The Project White Room** şirketin yazılım girişimidir. Kısa menü etiketi **White Room** olarak kullanılır. Satranç ürününün adı **Roklio**, video not defterinin adı **Unicorn** olarak korunur. [White Room kimliği](https://github.com/theprojectwhiteroom/brand).
 
 Kurumu ilk tanıtan yüzeyde sözcük logosunu, dar alanlarda sekiz parçalı simgeyi kullanın. Simgedeki yüksekliğin en az dörtte biri kadar boşluk bırakın. Beyaz SVG’ler koyu zemin içindir. Logoların yönünü, oranlarını ve harf aralıklarını koruyun.
 
