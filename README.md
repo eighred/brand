@@ -2,6 +2,8 @@
 
 # Eighred · Brand
 
+> **For reference only.** Any other use requires prior written permission from Eighred Company, subject to the exceptions in the [EPSL](LICENSE.md).
+
 A visual reference for Eighred Company and The Project White Room. [Identity guide](docs/identity.md) · [Türkçe rehber](docs/kimlik.md) · [Rights and permissions](LICENSE.md)
 
 | Identity | Primary artwork | Profile image |
@@ -31,6 +33,6 @@ Twelve front-facing illustrations for Eighred profiles. The index identifies art
 
 ## Permissions
 
-This is a public reference. Eighred-owned artwork and text in this release are covered by the [Eighred Private Source License 2026.12.1](LICENSE.md). No commercial use, brand representation, adaptation or redistribution is granted by EPSL. Rights arising under applicable law or the platform’s own terms are preserved.
+The [Eighred Private Source License 2026.12.1](LICENSE.md) applies to Eighred’s work. Third-party materials remain subject to their own terms.
 
 [Eighred Company](https://eighred.com/) · [Licence](https://eighred.com/licenses/epsl)

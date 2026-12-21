@@ -2,6 +2,8 @@
 
 [Back to the collection](../README.md) · [Türkçe](kimlik.md)
 
+> **For reference only.** Any other use requires prior written permission from Eighred Company, subject to the exceptions in the [EPSL](../LICENSE.md).
+
 ## Naming
 
 Use **Eighred Company** on first mention and **Eighred** thereafter. **The Project White Room** is a software initiative of Eighred Company. **White Room** is the short navigation label. Use **Roklio** for the chess product and **Unicorn** for the video notebook. [White Room identity](https://github.com/theprojectwhiteroom/brand).
@@ -23,4 +25,4 @@ Set headings in Founders Grotesk Semibold and copy in Founders Grotesk Text Regu
 | Secondary | #C0C0C0 | #4E4E4E |
 | Divider | #363636 | #DEDEDE |
 
-Reserve colour for state or feedback and always pair it with text. Check artwork in circular and square frames at 40 pixels. These specifications apply to authorised use under the [licence](../LICENSE.md).
+Reserve colour for state or feedback and always pair it with text. Check artwork in circular and square frames at 40 pixels.
