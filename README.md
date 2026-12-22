@@ -4,7 +4,9 @@
 
 > **For reference only.** Any other use requires prior written permission from Eighred Company, subject to the exceptions in the [EPSL](LICENSE.md).
 
-A visual reference for Eighred Company and The Project White Room. [Identity guide](docs/identity.md) · [Türkçe rehber](docs/kimlik.md) · [Rights and permissions](LICENSE.md)
+The marks and portraits of Eighred Company and its software initiative, The Project White Room.
+
+[Identity guide](docs/identity.md) · [Rights and permissions](LICENSE.md)
 
 | Identity | Primary artwork | Profile image |
 |---|---|---|
@@ -13,7 +15,7 @@ A visual reference for Eighred Company and The Project White Room. [Identity gui
 
 ## Portraits
 
-Twelve front-facing illustrations for Eighred profiles. The index identifies artwork. It does not represent a staff directory.
+These twelve illustrations are profile avatars. The numbers identify the drawings. A portrait alone does not verify that someone works at Eighred.
 
 <p>
 <img src="assets/avatars/01.png" alt="01 · Knitted cap" width="14%">
